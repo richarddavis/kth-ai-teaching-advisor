@@ -7,7 +7,7 @@
       "name": "kth-ai-teaching-advisor",
       "source": "./",
       "description": "Evidence-grounded answers for KTH teachers on the legal and institutional rules for AI in teaching (unofficial prototype).",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }

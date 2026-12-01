@@ -1,6 +1,6 @@
 {
   "name": "kth-ai-teaching-advisor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "KTH AI Teaching Advisor (unofficial prototype pending KTH institutional validation): evidence-grounded answers for KTH teachers on the legal and institutional rules for AI in teaching, from a versioned corpus of EU, Swedish and KTH sources.",
   "author": { "name": "Richard Lee Davis" },
   "keywords": ["kth", "ai-act", "gdpr", "higher-education", "teaching", "unofficial-prototype"]
