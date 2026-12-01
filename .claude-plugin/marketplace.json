@@ -1,0 +1,13 @@
+{
+  "name": "kth-ai-teaching-advisor",
+  "owner": { "name": "Richard Lee Davis" },
+  "metadata": { "description": "KTH AI Teaching Advisor — unofficial prototype pending KTH institutional validation." },
+  "plugins": [
+    {
+      "name": "kth-ai-teaching-advisor",
+      "source": "./",
+      "description": "Evidence-grounded answers for KTH teachers on the legal and institutional rules for AI in teaching (unofficial prototype).",
+      "version": "0.1.0"
+    }
+  ]
+}
