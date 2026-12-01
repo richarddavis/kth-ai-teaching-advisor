@@ -1,5 +1,5 @@
 {
-  "name": "kth-ai-teaching-advisor",
+  "name": "kth-teaching-tools",
   "owner": { "name": "Richard Lee Davis" },
   "metadata": { "description": "KTH AI Teaching Advisor — unofficial prototype pending KTH institutional validation." },
   "plugins": [

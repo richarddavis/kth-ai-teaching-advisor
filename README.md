@@ -28,21 +28,16 @@ See the [privacy notice](https://kth-advisor-public-retrieval.richard-lee-davis.
 
 ## Install in Claude Code
 
-At the prompt of a Claude Code terminal session:
-
-```text
-/plugin install kth-ai-teaching-advisor --marketplace richarddavis/kth-ai-teaching-advisor
-```
-
-Answer `y` to add the marketplace, then choose a scope.
-
-From a shell:
+From a shell, add this GitHub marketplace and install the advisor:
 
 ```bash
-claude plugin install kth-ai-teaching-advisor --marketplace richarddavis/kth-ai-teaching-advisor
+claude plugin marketplace add richarddavis/kth-ai-teaching-advisor
+claude plugin install kth-ai-teaching-advisor@kth-teaching-tools
 ```
 
-In the Claude desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `richarddavis/kth-ai-teaching-advisor`, then Add plugin.
+Inside a Claude Code session the same commands work as `/plugin marketplace add richarddavis/kth-ai-teaching-advisor` and `/plugin install kth-ai-teaching-advisor@kth-teaching-tools`. Start a new session after installation.
+
+In the Claude desktop app: open **Customize**, then **Plugins**, click **Add**, choose **Add marketplace**, enter `richarddavis/kth-ai-teaching-advisor`, then select **KTH AI Teaching Advisor** under **Discover** and click **Add**. Use it in the **Cowork** tab or Claude Code; in ordinary chat the plugin's local source tools do not run, and the advisor says so instead of answering.
 
 Requirements: Claude Code and `python3` (3.10 or later) on the PATH.
 
