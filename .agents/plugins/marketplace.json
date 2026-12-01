@@ -1,0 +1,20 @@
+{
+  "name": "kth-teaching-tools",
+  "interface": {
+    "displayName": "KTH Teaching Tools (Unofficial)"
+  },
+  "plugins": [
+    {
+      "name": "kth-ai-teaching-advisor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kth-ai-teaching-advisor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Education & Research"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kth-ai-teaching-advisor",
+  "version": "1.1.0",
+  "author": {
+    "name": "Richard Lee Davis"
+  },
+  "description": "An independently published, unofficial prototype by Richard Lee Davis. It helps KTH teachers find and interpret legal and institutional sources on using AI in teaching and assessment. Ask in Swedish or English. It links to underlying evidence, distinguishes requirements from recommendations, and flags missing evidence. It is not a KTH service and does not provide official approval or accept student records.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "KTH AI Teaching Advisor",
+        "shortDescription": "AI guidance for KTH teachers",
+        "longDescription": "An independently published, unofficial prototype by Richard Lee Davis. It helps KTH teachers find and interpret legal and institutional sources on using AI in teaching and assessment. Ask in Swedish or English. It links to underlying evidence, distinguishes requirements from recommendations, and flags missing evidence. It is not a KTH service and does not provide official approval or accept student records.",
+        "category": "Education & Research",
+        "developerName": "Richard Lee Davis",
+        "logo": "./assets/advisor.svg",
+        "composerIcon": "./assets/advisor.svg",
+        "websiteURL": "https://kth-advisor-public-retrieval.richard-lee-davis.chatgpt.site/",
+        "supportURL": "https://kth-advisor-public-retrieval.richard-lee-davis.chatgpt.site/support",
+        "privacyPolicyURL": "https://kth-advisor-public-retrieval.richard-lee-davis.chatgpt.site/privacy",
+        "termsOfServiceURL": "https://kth-advisor-public-retrieval.richard-lee-davis.chatgpt.site/terms"
+      }
+    }
+  },
+  "homepage": "https://kth-advisor-public-retrieval.richard-lee-davis.chatgpt.site/",
+  "keywords": [
+    "education",
+    "teaching",
+    "Sweden",
+    "AI",
+    "evidence"
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Open book with citation marker">
+<rect width="256" height="256" rx="56" fill="#13324c"/>
+<path d="M56 77c24-7 48-4 72 12v96c-21-15-45-20-72-13V77zm144 0c-24-7-48-4-72 12v96c21-15 45-20 72-13V77z" fill="#f3f8fa"/>
+<path d="M128 89v96M71 105c16-2 30 1 43 7m-43 13c16-2 30 1 43 7m-43 13c16-2 30 1 43 7m28-8c14-7 28-9 43-7m-43 25c14-7 28-9 43-7" fill="none" stroke="#3b637a" stroke-width="5" stroke-linecap="round"/>
+<path d="M156 86h26v44l-13-9-13 9V86z" fill="#11816d"/>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "kth-ai-teaching-advisor": {
+      "type": "streamable-http",
+      "url": "https://kth-advisor-public-retrieval.richard-lee-davis.chatgpt.site/advisor-mcp"
+    }
+  }
+}
